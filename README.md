@@ -15,7 +15,7 @@ Papan pemuka **Dialog Prestasi 2026** bagi **semua subjek** (12 subjek): rumusan
 - **Persembahan**: skrin penuh tanpa bar sisi; ◀ ▶ untuk beralih, P untuk buka/tutup
 - Navigasi: bar sisi, carian nama murid, atau kekunci ◀ ▶ · M (menu utama)
 
-- **Tahun 4 — matriks pembelajaran**: matriks murid × subjek (TP PBD) 4 Bijak, dan borang analisis item BM, BI, Matematik dan Sains (indeks kesukaran, indeks diskriminasi, prestasi ikut aras, matriks murid × SP). Markah item disimpan dalam pelayar peranti guru sahaja, tidak dalam repo.
+- **Matriks Pembelajaran Tahun 4**: borang analisis item BM, BI, Matematik dan Sains (item objektif A–D dengan kunci jawapan dan analisis pengganggu, item subjektif dengan markah; indeks kesukaran dan diskriminasi; gred A–F anggaran; prestasi ikut konstruk, aras dan SP) serta rumusan kelas murid × subjek. Jawapan murid disimpan dalam pelayar peranti guru sahaja, tidak dalam repo.
 
 ## Privasi dan akses
 
